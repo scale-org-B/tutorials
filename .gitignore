@@ -1,0 +1,17 @@
+.DS_Store
+*.class
+*.jar
+*.cpgz
+target/
+*.class
+*.war
+*.ear
+*.db
+*.log
+*.tmp
+*.swp
+*.bak
+*.sqlite
+*.tar.gz
+*.zip
+classpath.txt

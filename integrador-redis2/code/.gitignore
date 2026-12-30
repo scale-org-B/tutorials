@@ -1,0 +1,12 @@
+*.class
+*.jar
+*.war
+*.ear
+*.db
+*.log
+*.tmp
+*.swp
+*.bak
+*.DS_Store
+*.sqlite
+src/target/
